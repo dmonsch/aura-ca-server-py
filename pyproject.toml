@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aura-ca-server"
+version = "0.1.0"
+description = "Continuous authentication server for the AURA project"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "David Monschein" },
+  { name = "AURA project" }
+]
+dependencies = [
+  "Flask>=3.0",
+  "cryptography>=42",
+  "numpy>=1.26",
+  "pymongo>=4.6",
+  "pyOpenSSL>=24",
+  "redis>=5",
+  "requests>=2.31",
+  "torch>=2.2",
+  "urllib3>=2"
+]
+
+[project.optional-dependencies]
+dev = [
+  "mongomock>=4.1",
+  "pytest>=8",
+  "ruff>=0.5"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.setuptools]
+py-modules = ["app", "auth", "cert_handler", "config", "conym", "storage"]
+packages = ["models"]

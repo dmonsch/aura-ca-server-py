@@ -1,0 +1,14 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: redis-server --requirepass ${AURA_REDIS_PASSWORD:-aura-dev-redis-password}
+    ports:
+      - "6379:6379"
+
+  mongo:
+    image: mongo:7
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${AURA_MONGO_USER:-aura-ca-server}
+      MONGO_INITDB_ROOT_PASSWORD: ${AURA_MONGO_PASSWORD:-aura-dev-mongo-password}
+    ports:
+      - "27017:27017"

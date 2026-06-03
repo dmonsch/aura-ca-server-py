@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "AURA Continuous Authentication Server"
+authors:
+  - family-names: "Monschein"
+    given-names: "David"
+  - name: "AURA project"
+type: software
+license: Apache-2.0
+url: "https://www.h-ka.de/idss/aura-ai"
+date-released: "2026-06-03"
+references:
+  - type: article
+    authors:
+      - family-names: "Monschein"
+        given-names: "David"
+      - family-names: "Knecht"
+        given-names: "Markus"
+      - family-names: "Samara"
+        given-names: "Mustafa Al"
+      - family-names: "Peregrina"
+        given-names: "José Antonio"
+      - family-names: "Piotrowski"
+        given-names: "Tim"
+      - family-names: "Gohlke"
+        given-names: "Sascha"
+      - family-names: "Bennis"
+        given-names: "Ismail"
+      - family-names: "Azan"
+        given-names: "Wilfrid"
+      - family-names: "Abouaissa"
+        given-names: "Abdelhafid"
+      - family-names: "Garcia-de-Prado"
+        given-names: "Alfonso"
+      - family-names: "Gilg"
+        given-names: "Marc"
+      - family-names: "Neumann"
+        given-names: "Eva-Maria"
+      - family-names: "Nochta"
+        given-names: "Zoltán"
+      - family-names: "Ortiz"
+        given-names: "Guadalupe"
+      - family-names: "Szilagyi"
+        given-names: "Ioan"
+      - family-names: "Waldhorst"
+        given-names: "Oliver P."
+      - family-names: "Zirpins"
+        given-names: "Christian"
+    title: "A Privacy-Preserving Behavioral Authentication Framework for Public Transport Applications"
+    journal: "IEEE Access"
+    year: 2026
+    volume: 14
+    start: 81861
+    end: 81884
+    doi: "10.1109/ACCESS.2026.3694816"
